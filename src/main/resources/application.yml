@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: demo-cloud-config-server
+  profiles:
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: file:///C:/Users/vipjain2/IdeaProjects/demo-cloud-config-server/src/main/resources/demo-cloud-client
+server:
+  port: 8888
