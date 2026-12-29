@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: cloud-config-filesystem-server
+  profiles:
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: file:///C:/Users/vipjain2/IdeaProjects/demo-cloud-config-server/cloud-config-filesystem-server/src/main/resources/spring-clients-properties
+server:
+  port: 7777

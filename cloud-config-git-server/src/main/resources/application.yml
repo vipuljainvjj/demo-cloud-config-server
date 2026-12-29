@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: cloud-config-git-server
+  profiles:
+    active: default
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/vipuljainvjj/SpringBootCloudConfig
+          default-label: main
+server:
+  port: 8888
